@@ -455,7 +455,7 @@ def _render_thankyou(slide, data: dict):
                   font_size=Pt(38), bold=True, color=COLOR_ACCENT, align=PP_ALIGN.CENTER)
 
     # Job title — centered
-    _add_text_box(slide, "Backend Developer",
+    _add_text_box(slide, "Full Stack Developer",
                   m, Emu(int(sh * 0.43)),
                   sw - 2 * m, Emu(int(sh * 0.09)),
                   font_size=Pt(24), color=COLOR_SUBTEXT, align=PP_ALIGN.CENTER)

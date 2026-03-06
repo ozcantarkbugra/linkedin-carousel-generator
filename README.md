@@ -70,13 +70,18 @@ linkedin-carousel-generator/
 │   ├── generator.py            # Slide renderer (python-pptx)
 │   ├── themes.py               # Renkler, fontlar, boyutlar
 │   ├── diagram_generator.py    # Redis diyagramları (Pillow)
-│   └── postgresql_diagrams.py  # PostgreSQL diyagramları (Pillow)
+│   ├── postgresql_diagrams.py  # PostgreSQL diyagramları (Pillow)
+│   └── mysql_diagrams.py       # MySQL diyagramları (Pillow)
 ├── redis/
 │   ├── content/redis.md
 │   ├── assets/                 # Otomatik üretilen PNG'ler
 │   └── output/                 # redis_carousel.pptx / .pdf
-└── postgresql/
-    ├── content/postgresql.md
+├── postgresql/
+│   ├── content/postgresql.md
+│   ├── assets/
+│   └── output/
+└── mysql/
+    ├── content/mysql.md
     ├── assets/
     └── output/
 ```
@@ -144,6 +149,7 @@ topic: redis
 |------|--------|-------------|
 | `redis` | Mimari, veri tipleri, rate limiting, replication | `cover`, `cache_flow`, `data_types`, `rate_limit`, `replication` |
 | `postgresql` | MVCC, WAL, index tipleri, replication | `cover`, `mvcc`, `wal`, `indexes`, `replication` |
+| `mysql` | InnoDB, index tasarımı, replication, optimizasyon | `cover`, `innodb`, `indexes`, `replication`, `optimization` |
 
 ---
 
@@ -210,3 +216,4 @@ MIT License — dilediğin gibi kullanabilirsin.
 ---
 
 *Tarık Buğra Özcan — [linkedin.com/in/ozcantarkbugra](https://linkedin.com/in/ozcantarkbugra)*
+
