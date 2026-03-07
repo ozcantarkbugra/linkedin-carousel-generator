@@ -18,6 +18,7 @@ def _generate_diagrams(topic: str):
         "redis":      "carousel_generator.diagram_generator",
         "postgresql": "carousel_generator.postgresql_diagrams",
         "mysql":      "carousel_generator.mysql_diagrams",
+        "mongodb":    "carousel_generator.mongodb_diagrams",
     }
     module_name = generators.get(topic)
     if not module_name:
